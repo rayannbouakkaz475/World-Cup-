@@ -1,0 +1,9 @@
+{
+  "name": "Coupe du Monde 2026",
+  "short_name": "CDM 2026",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#08233f",
+  "background_color": "#f4f7fb"
+}
